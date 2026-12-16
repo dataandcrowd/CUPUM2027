@@ -1,0 +1,5 @@
+scenario,arm,seeds,cars_per_driver,car_share_base,car_share_charge,pt_share_base,pt_share_charge,wfh_share_base,wfh_share_charge,daily_car_change_agents,daily_pt_change_agents,daily_pt_change_cars,daily_pt_change_cars_min,daily_pt_change_cars_max,car_drivers_base,car_to_pt_agents,car_to_pt_cars,car_to_pt_cars_min,car_to_pt_cars_max,car_to_wfh_cars,pt_to_car_cars,car_to_pt_share_of_drivers
+NZ$6,Rule,3,23.449,0.853,0.644,0.147,0.334,0.0,0.022,-198.667,177.667,4165.909,4024.631,4238.372,810.333,177.333,4158.049,4024.631,4232.558,492.423,0.0,0.219
+NZ$18,Rule,3,23.449,0.853,0.318,0.147,0.553,0.0,0.129,-508.733,386.333,9059.332,8912.791,9209.788,810.333,386.0,9051.472,8906.977,9192.02,2868.717,0.0,0.476
+NZ$6,LLM,3,23.974,0.839,0.548,0.161,0.42,0.0,0.032,-276.7,246.0,5898.126,5675.125,6040.681,792.667,241.0,5777.923,5591.022,5885.604,814.344,0.0,0.304
+NZ$18,LLM,3,23.974,0.839,0.254,0.161,0.707,0.0,0.04,-556.233,518.733,12435.016,12169.048,12590.553,792.667,514.333,12329.467,12047.619,12479.434,951.022,0.0,0.649
